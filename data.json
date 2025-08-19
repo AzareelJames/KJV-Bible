@@ -1,0 +1,4 @@
+{ 
+    "Bible Current API": "https://bible-api.com/[B]+[C]:[V]?translation=[T]",
+    "version": "KJV"
+}
